@@ -1,0 +1,5 @@
+ROM VERIFIED 1024 words
+Program/Verify Operation successful.
+FLASH_VERIFIED
+MODE=001
+BOOT_DONE=1

@@ -1,0 +1,10 @@
+/work/
+/mb/
+/rtl/
+/sim_*/
+.Xil/
+*.log
+*.jou
+*.rpt
+program.elf
+program.bin

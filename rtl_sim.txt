@@ -1,0 +1,20 @@
+t=                5000 floor=1 LED=00000
+t=            43575000 floor=2 LED=10100
+t=            83585000 floor=3 LED=10101
+t=           143595000 floor=4 LED=10001
+t=           183605000 floor=5 LED=10001
+t=           243615000 floor=4 LED=00001
+t=           283625000 floor=3 LED=00001
+t=           323635000 floor=2 LED=00001
+t=           363645000 floor=1 LED=00001
+PASS route 1-3-5-1
+t=           423655000 floor=2 LED=00010
+t=           457575000 floor=1 LED=00000
+PASS debounce hold reset
+t=           501125000 floor=2 LED=10000
+t=           541135000 floor=3 LED=10000
+t=           581145000 floor=4 LED=10000
+t=           621155000 floor=5 LED=10000
+PASS cancel 3 and continue to 5
+t=           686225000 floor=4 LED=00000
+PASS cancel last stops at next floor

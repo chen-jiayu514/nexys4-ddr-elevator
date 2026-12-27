@@ -1,0 +1,336 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0xE08C55D83D804152",
+      "device": "xc7a100tcsg324-1",
+      "name": "clock_bd",
+      "synth_flow_mode": "None",
+      "tool_version": "2018.3",
+      "validated": "true"
+    },
+    "design_tree": {
+      "timer": "",
+      "screen": "",
+      "zero": "",
+      "so": "",
+      "st": "",
+      "mo": "",
+      "mt": ""
+    },
+    "ports": {
+      "clk": {
+        "direction": "I"
+      },
+      "digits": {
+        "direction": "I",
+        "left": "15",
+        "right": "0"
+      },
+      "an": {
+        "direction": "O",
+        "left": "3",
+        "right": "0"
+      },
+      "seg": {
+        "direction": "O",
+        "left": "6",
+        "right": "0"
+      },
+      "dp": {
+        "direction": "O"
+      },
+      "clr": {
+        "direction": "I"
+      },
+      "clear_so": {
+        "direction": "I"
+      },
+      "so_qa": {
+        "direction": "O"
+      },
+      "so_qb": {
+        "direction": "O"
+      },
+      "so_qc": {
+        "direction": "O"
+      },
+      "so_qd": {
+        "direction": "O"
+      },
+      "clear_st": {
+        "direction": "I"
+      },
+      "st_qa": {
+        "direction": "O"
+      },
+      "st_qb": {
+        "direction": "O"
+      },
+      "st_qc": {
+        "direction": "O"
+      },
+      "st_qd": {
+        "direction": "O"
+      },
+      "clear_mo": {
+        "direction": "I"
+      },
+      "mo_qa": {
+        "direction": "O"
+      },
+      "mo_qb": {
+        "direction": "O"
+      },
+      "mo_qc": {
+        "direction": "O"
+      },
+      "mo_qd": {
+        "direction": "O"
+      },
+      "clear_mt": {
+        "direction": "I"
+      },
+      "mt_qa": {
+        "direction": "O"
+      },
+      "mt_qb": {
+        "direction": "O"
+      },
+      "mt_qc": {
+        "direction": "O"
+      },
+      "mt_qd": {
+        "direction": "O"
+      }
+    },
+    "components": {
+      "timer": {
+        "vlnv": "xilinx.com:xup:clk_div:1.0",
+        "xci_name": "clock_bd_timer_0",
+        "parameters": {
+          "N": {
+            "value": "99999999"
+          }
+        }
+      },
+      "screen": {
+        "vlnv": "xilinx.com:xup:seg7decimal:1.0",
+        "xci_name": "clock_bd_screen_0"
+      },
+      "zero": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "xci_name": "clock_bd_zero_0",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "0"
+          }
+        }
+      },
+      "so": {
+        "vlnv": "xilinx.com:XUP:decimal_counter:1.0",
+        "xci_name": "clock_bd_so_0"
+      },
+      "st": {
+        "vlnv": "xilinx.com:XUP:decimal_counter:1.0",
+        "xci_name": "clock_bd_st_0"
+      },
+      "mo": {
+        "vlnv": "xilinx.com:XUP:decimal_counter:1.0",
+        "xci_name": "clock_bd_mo_0"
+      },
+      "mt": {
+        "vlnv": "xilinx.com:XUP:decimal_counter:1.0",
+        "xci_name": "clock_bd_mt_0"
+      }
+    },
+    "nets": {
+      "clk_1": {
+        "ports": [
+          "clk",
+          "timer/clk_in",
+          "screen/clk"
+        ]
+      },
+      "digits_1": {
+        "ports": [
+          "digits",
+          "screen/x"
+        ]
+      },
+      "screen_a_to_g": {
+        "ports": [
+          "screen/a_to_g",
+          "seg"
+        ]
+      },
+      "screen_an": {
+        "ports": [
+          "screen/an",
+          "an"
+        ]
+      },
+      "screen_dp": {
+        "ports": [
+          "screen/dp",
+          "dp"
+        ]
+      },
+      "clr_1": {
+        "ports": [
+          "clr",
+          "screen/clr"
+        ]
+      },
+      "clear_so_1": {
+        "ports": [
+          "clear_so",
+          "so/r0_1",
+          "so/r0_2"
+        ]
+      },
+      "zero_dout": {
+        "ports": [
+          "zero/dout",
+          "so/r9_1",
+          "so/r9_2",
+          "st/r9_1",
+          "st/r9_2",
+          "mo/r9_1",
+          "mo/r9_2",
+          "mt/r9_1",
+          "mt/r9_2"
+        ]
+      },
+      "timer_clk_out": {
+        "ports": [
+          "timer/clk_out",
+          "so/cp1_n"
+        ]
+      },
+      "so_qa": {
+        "ports": [
+          "so/qa",
+          "so/cp2_n",
+          "so_qa"
+        ]
+      },
+      "so_qb1": {
+        "ports": [
+          "so/qb",
+          "so_qb"
+        ]
+      },
+      "so_qc1": {
+        "ports": [
+          "so/qc",
+          "so_qc"
+        ]
+      },
+      "so_qd1": {
+        "ports": [
+          "so/qd",
+          "so_qd",
+          "st/cp1_n"
+        ]
+      },
+      "clear_st_1": {
+        "ports": [
+          "clear_st",
+          "st/r0_1",
+          "st/r0_2"
+        ]
+      },
+      "st_qa": {
+        "ports": [
+          "st/qa",
+          "st/cp2_n",
+          "st_qa"
+        ]
+      },
+      "st_qb1": {
+        "ports": [
+          "st/qb",
+          "st_qb"
+        ]
+      },
+      "st_qc1": {
+        "ports": [
+          "st/qc",
+          "st_qc",
+          "mo/cp1_n"
+        ]
+      },
+      "st_qd1": {
+        "ports": [
+          "st/qd",
+          "st_qd"
+        ]
+      },
+      "clear_mo_1": {
+        "ports": [
+          "clear_mo",
+          "mo/r0_1",
+          "mo/r0_2"
+        ]
+      },
+      "mo_qa": {
+        "ports": [
+          "mo/qa",
+          "mo/cp2_n",
+          "mo_qa"
+        ]
+      },
+      "mo_qb1": {
+        "ports": [
+          "mo/qb",
+          "mo_qb"
+        ]
+      },
+      "mo_qc1": {
+        "ports": [
+          "mo/qc",
+          "mo_qc"
+        ]
+      },
+      "mo_qd1": {
+        "ports": [
+          "mo/qd",
+          "mo_qd",
+          "mt/cp1_n"
+        ]
+      },
+      "clear_mt_1": {
+        "ports": [
+          "clear_mt",
+          "mt/r0_1",
+          "mt/r0_2"
+        ]
+      },
+      "mt_qa": {
+        "ports": [
+          "mt/qa",
+          "mt/cp2_n",
+          "mt_qa"
+        ]
+      },
+      "mt_qb1": {
+        "ports": [
+          "mt/qb",
+          "mt_qb"
+        ]
+      },
+      "mt_qc1": {
+        "ports": [
+          "mt/qc",
+          "mt_qc"
+        ]
+      },
+      "mt_qd1": {
+        "ports": [
+          "mt/qd",
+          "mt_qd"
+        ]
+      }
+    }
+  }
+}

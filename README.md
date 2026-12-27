@@ -39,3 +39,5 @@ test.v 将每秒缩短到 2000 周期，滤波缩短到 5 周期。查看 *_sim.
 本机验证记录见 verification.txt。Vivado 提示 Memdata 28-127，工程未采用 data2mem 后加载。已逐字比对布线后的 ROM 与 code.mem，1024 字全部相同。下载记录只验证配置完成，机械按键和显示需要现场观察。工程还提示未显式指定配置电压 CFGBVS。压缩包包含重建脚本，不含 Vivado 缓存和生成工程目录。
 
 
+
+[10 个分日期实验工程与使用说明](labs/README.md)
